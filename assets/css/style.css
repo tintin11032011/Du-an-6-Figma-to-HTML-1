@@ -6,4 +6,71 @@ html {
 }
 body {
   font-size: 1.6rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+/* ------common------ */
+a {
+  text-decoration: none;
+}
+.main-content {
+  width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: calc(100% - 24px);
+}
+.btn {
+  display: inline-block;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  background-color: black;
+  padding: 0px 16px;
+  border-radius: 24.5px;
+  line-height: 50px;
+  min-width: 118px;
+}
+/* ------header------ */
+.header.fixed {
+  position: sticky;
+  top: -28px;
+}
+.header .body-header {
+  display: flex;
+  align-items: center;
+  padding: 36px 0 8px;
+  background: #fffcf4ff;
+}
+.nav ul {
+  display: flex;
+}
+.nav {
+  margin-left: auto;
+}
+.nav a {
+  position: relative;
+  color: #5f5b53ff;
+  padding: 8px 21px;
+}
+.nav li.active a,
+.nav a:hover {
+  /* font-weight: 600; */
+  color: black;
+  text-shadow: 1px 0 0 currentColor;
+}
+.nav li.active a::after {
+  content: "";
+  display: block;
+  width: 1.2rem;
+  height: 2px;
+  background-color: #000;
+  position: absolute;
+  left: 21px;
+  bottom: 6px;
+}
+.header .btn-sign-up {
+  min-width: 144px;
+}
+.header .action {
+  margin-left: 49px;
 }
