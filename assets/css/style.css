@@ -207,3 +207,89 @@ a {
 .describtion strong:nth-last-of-type(2) {
   margin-left: 28px;
 }
+/* -------------popular-course-------------- */
+.popular-course {
+  padding: 200px 0;
+}
+.popular-course-top {
+  display: flex;
+  align-items: center;
+}
+.popular-course-top-left {
+  width: 40%;
+}
+.popular-course-top-left .heading {
+  font-family: var(--Sen-font);
+  font-weight: 700;
+  font-size: 3.8rem;
+}
+.popular-course .describtion {
+  color: #5f5b53ff;
+  font-size: 1.8rem;
+  line-height: 1.6666666666666667;
+  margin-top: 16px;
+}
+.popular-course-top .icon {
+  padding: 14px 17px;
+}
+.popular-course-top .icon1 {
+  border: 1px solid #ffb900ff;
+  border-radius: 50%;
+  /* margin-left: auto; */
+}
+.popular-course-top .icon2 {
+  background: #ffb900ff;
+  border-radius: 50%;
+}
+.popular-course-top-right {
+  margin-left: auto;
+}
+.popular-course-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.popular-course-main .anh {
+  width: 100%;
+  height: 228px;
+}
+.popular-course-main .item {
+  width: 31%;
+  border-radius: 12px;
+  box-shadow: 0px 18px 36px 0px #0000000d;
+  border: 1px solid #e2dfdaff;
+}
+.popular-course .item .ten-khoa {
+  display: flex;
+  align-items: center;
+}
+.popular-course .item .title {
+  font-size: 18px;
+  font-weight: 600;
+}
+.popular-course .item .icon-star {
+  margin-left: auto;
+}
+.popular-course .item .than-khoa {
+  padding: 22px;
+}
+.popular-course .item .phan-gia-tien {
+  display: flex;
+  align-items: center;
+}
+.popular-course .item .btn {
+  margin-left: auto;
+}
+.popular-course .item .btn-dac-biet {
+  background: #ffb900ff;
+}
+.popular-course .item .describtion {
+  font-size: 14px;
+  line-height: 1.8571428571428572;
+  margin-top: 6px;
+}
+.popular-course .item span {
+  color: #ffb900ff;
+  margin-left: 6.44px;
+}
+/* ---------------cau-cham-ngon------- */
